@@ -1,0 +1,11 @@
+/* Eporner Download Manager - dark theme aligned with SiteConfig variables */
+#eporner-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-primary);
+}
+#eporner-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
